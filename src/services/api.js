@@ -37,4 +37,19 @@ export const deleteStore = async (id) => {
   return response.data;
 };
 
+export const uploadFile = async (orderFile, settleFile, prodFile, storeId) => {
+  const formData = new FormData();
+  formData.append('order', orderFile);
+  formData.append('settlement', settleFile);
+  formData.append('product', prodFile);
+  formData.append('storeId', storeId);
+  const response = await api.post('/upload/multiple', formData);
+  return response.data;
+};
+
+export const processMapping = async (storeId, mapping, filePaths) => {
+  const response = await api.post('/transactions/process', { storeId, mapping, filePaths });
+  return response.data;
+};
+
 export default api;

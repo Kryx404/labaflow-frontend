@@ -111,7 +111,7 @@ const Dashboard = () => {
                         <p className="text-sm text-gray-500 mt-1 inline-block bg-gray-100 px-2 py-0.5 rounded-full">{store.platform}</p>
                       </div>
                       <div className="flex gap-2 w-full sm:w-auto">
-                        <button className="btn w-full sm:w-auto bg-white border border-gray-300 text-sm hover:bg-gray-50 text-gray-700 focus:ring-primary-500">
+                        <button onClick={() => navigate('/upload')} className="btn w-full sm:w-auto bg-white border border-gray-300 text-sm hover:bg-gray-50 text-gray-700 focus:ring-primary-500">
                           Kelola Excel
                         </button>
                         <button onClick={() => handleDelete(store.id)} className="btn bg-white border border-red-200 text-red-600 hover:bg-red-50 focus:ring-red-500 px-3">
