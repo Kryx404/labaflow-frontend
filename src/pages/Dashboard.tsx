@@ -110,12 +110,15 @@ const Dashboard = () => {
                         <h3 className="font-semibold text-gray-900 border-b border-transparent hover:border-gray-900 inline-block cursor-pointer">{store.name}</h3>
                         <p className="text-sm text-gray-500 mt-1 inline-block bg-gray-100 px-2 py-0.5 rounded-full">{store.platform}</p>
                       </div>
-                      <div className="flex gap-2 w-full sm:w-auto">
-                        <button onClick={() => navigate('/upload')} className="btn w-full sm:w-auto bg-white border border-gray-300 text-sm hover:bg-gray-50 text-gray-700 focus:ring-primary-500">
+                      <div className="flex flex-wrap gap-2 w-full sm:w-auto mt-3 sm:mt-0 justify-end">
+                        <button onClick={() => navigate('/upload')} className="btn w-full sm:w-auto bg-white border border-gray-300 text-sm hover:bg-gray-50 text-gray-700 font-medium">
                           Kelola Excel
                         </button>
-                        <button onClick={() => handleDelete(store.id)} className="btn bg-white border border-red-200 text-red-600 hover:bg-red-50 focus:ring-red-500 px-3">
-                          <Trash2 size={16} />
+                        <button onClick={() => navigate(`/report/${store.id}`)} className="btn w-full sm:w-auto bg-primary-50 border border-primary-200 text-sm hover:bg-primary-100 text-primary-700 font-medium">
+                          Lihat Laporan
+                        </button>
+                        <button onClick={() => handleDelete(store.id)} className="btn w-full sm:w-auto bg-white border border-red-200 text-red-600 hover:bg-red-50 px-3">
+                          <Trash2 size={16} className="mx-auto sm:mx-0" />
                         </button>
                       </div>
                     </li>

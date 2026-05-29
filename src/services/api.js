@@ -52,4 +52,9 @@ export const processMapping = async (storeId, mapping, filePaths) => {
   return response.data;
 };
 
+export const getStoreStats = async (storeId) => {
+  const response = await api.get(`/transactions/stats/${storeId}`);
+  return response.data;
+};
+
 export default api;
